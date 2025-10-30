@@ -1,0 +1,15 @@
+*{
+    box-sizing: border-box;
+}
+
+
+input{
+    display: flex;   
+    margin: 20px;
+    
+}
+.error-text{
+    font-size: 14px;
+    color: red;
+    margin: 10px;
+}
